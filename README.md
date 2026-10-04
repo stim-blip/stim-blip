@@ -1,47 +1,53 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,15,36,49&height=180&section=header&text=Xahara%20(stim-blip)&fontSize=42&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%"/>
-  
-  <p align="center">
-    <strong>Software Engineer • Systems Crafter • Native UI/UX Enthusiast</strong>
-  </p>
 
-  <p align="center">
-    <a href="https://github.com/stim-blip"><img src="https://img.shields.io/badge/Kotlin-2.0.0-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/></a>
-    <a href="https://github.com/stim-blip"><img src="https://img.shields.io/badge/Compose_Multiplatform-Desktop%20%26%20Android-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white"/></a>
-    <a href="https://github.com/stim-blip"><img src="https://img.shields.io/badge/Architecture-Clean%20%26%20Reactive-10B981?style=flat-square"/></a>
-    <a href="https://github.com/stim-blip"><img src="https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square"/></a>
-  </p>
+# Xahara
+
+**Software engineer building native, offline-first apps for Android and Linux.**
+Kotlin · Jetpack Compose · Compose Multiplatform
+
+![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-Android-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Compose Multiplatform](https://img.shields.io/badge/Compose_Multiplatform-Linux_Desktop-4F46E5?style=flat-square)
+![Supabase](https://img.shields.io/badge/Supabase-Sync-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+
 </div>
 
 ---
 
-### ⚡ Tentang Saya & Fokus Rekayasa
+## About
 
-Saya berfokus pada perancangan arsitektur perangkat lunak berkinerja tinggi, perancangan antarmuka pengguna berbasis **Liquid Glassmorphism**, serta ekosistem lintas platform (**Android, Linux, & Desktop**) menggunakan teknologi modern:
+I design and build productivity software end to end: data model, sync, security, analytics, and a polished native UI.
+My current focus is **Persist**, a habit and routine system that runs on Android and Linux desktop and stays in sync between them.
 
-- 🛠 **Languages & Frameworks:** Kotlin, Jetpack Compose, Compose Multiplatform, Coroutines & Flow.
-- 🧱 **Data & Architecture:** Room DB, SQLite JDBC, Offline-First Architecture, Supabase Realtime Sync.
-- 🎨 **Design Philosophy:** Minimalist liquid glass aesthetics, physics-based fluid spring animations, & high-contrast ergonomic dark themes.
+## Featured project
+
+### Persist — habit & routine system with built-in analytics
+
+> The source is private. Binaries are published openly in
+> [**persist-releases**](https://github.com/stim-blip/persist-releases/releases/latest).
+
+A cross-platform habit and task tracker with a liquid-glass interface, offline-first storage, and an analytics engine
+that turns your history into concrete, plain-language findings.
+
+| Area | What it does |
+| :--- | :--- |
+| **Cross-platform** | Two native apps — Android (Jetpack Compose) and Linux desktop (Compose Multiplatform) — kept in sync through the cloud. |
+| **Offline-first sync** | Room (Android) and SQLite (desktop) as the source of truth, synced through Supabase with row-level security. |
+| **Zero-knowledge encryption** | AES-256-GCM client-side encryption; the vault key is paired between devices with a QR code. |
+| **Insight engine** | Pure-Kotlin analytics shared by both apps: EWMA consistency score, Markov-chain failure risk, exact binomial tests for day-of-week patterns, task-to-task dependency detection, goal forecasting, and a logistic-regression model that is **backtested against a baseline before it is trusted**. |
+| **Self-updating** | In-app OTA updates driven by a version manifest and GitHub Releases. |
+
+**Stack:** `Kotlin` `Jetpack Compose` `Compose Multiplatform` `Room` `SQLite` `Coroutines & Flow` `Supabase` `OkHttp`
+
+## Repositories
+
+| Repository | Description |
+| :--- | :--- |
+| [**persist-releases**](https://github.com/stim-blip/persist-releases) | Release binaries (Android APK, Linux DEB) and the OTA update channel for Persist. |
+| Persist *(private)* | Application source code — Android and Linux desktop. |
 
 ---
 
-### 🚀 Proyek Pilihan
-
-| Project | Keterangan | Stack |
-| :--- | :--- | :--- |
-| [**Persist**](https://github.com/stim-blip/Persist) | Productivity & habit routine engine dengan heatmap aktivitas, analisis multi-stack, dan UI Liquid Glassmorphism terintegrasi. | `Kotlin` `Compose Multiplatform` `Room` `SQLite` |
-| [**Persist Releases**](https://github.com/stim-blip/persist-releases) | Repository distribusi biner OTA (Over-The-Air) untuk Android APK dan Linux DEB. | `GitHub Releases` `OTA Pipeline` |
-
----
-
-### 📊 Statistik GitHub
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=stim-blip&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=stim-blip&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="150" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <br/>
-  <sub><i>"Engineering seamless interaction between human routines and computational elegance."</i></sub>
+<sub>Based in Indonesia.</sub>
 </div>
