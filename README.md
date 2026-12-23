@@ -1,15 +1,15 @@
 <div align="center">
 
-# Xahara
+# Muhammad Nizar
 
-**Building offline-first, privacy-focused apps for Android and Linux.**
-Kotlin · Jetpack Compose · Compose Multiplatform · Supabase
+**Systems, Quantitative Research & Software Engineering** · Indonesia
 
-![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-Android-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Compose Multiplatform](https://img.shields.io/badge/Compose_Multiplatform-Linux_Desktop-4F46E5?style=flat-square)
-![Room](https://img.shields.io/badge/Room-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-Sync-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 </div>
 
@@ -17,46 +17,71 @@ Kotlin · Jetpack Compose · Compose Multiplatform · Supabase
 
 ## About
 
-I design and ship productivity and finance apps end to end: data model, sync, security, analytics, and a polished
-native UI. Everything I build is offline-first and encrypts personal data on the device before it ever reaches the cloud.
+I build reproducible econometric and data pipelines, low-overhead native apps (Android and Linux desktop), and offline-first web tools. My work sits at the intersection of **quantitative finance / systematic macro**, **statistical data engineering**, and **privacy-first software**.
 
-## Featured: Persist
+- **Data & Econometrics:** Zero-dependency Python tooling, time-series and walk-forward validation, macroeconomic nowcasting, and public-sector fiscal auditing.
+- **Systems & Native Apps:** Offline-first Android (Kotlin / Jetpack Compose) and Linux desktop utilities (Rust `egui`, Compose Multiplatform) built for constrained hardware.
+- **Engineering Discipline:** Reproducible pipelines, client-side encryption (`AES-256-GCM`), and out-of-sample testing.
+
+---
+
+## Featured Work
+
+### 1. CivicMetric — Public Fiscal Audit & Econometrics Toolkit
+*Python · Zero-Dependency · PyPI `v0.4.0` · MCP Server*
+
+Open-source Python library, CLI, and `stdio` JSON-RPC 2.0 MCP server for public budget auditing (APBN/APBD), procurement econometrics (Benford's Law, HHI, bid-rotation detection), causal policy evaluation (Panel DiD with parallel-trends checks), and conflict-of-interest graph screening.
+
+- **Core Toolkit:** [stim-blip/civicmetric](https://github.com/stim-blip/civicmetric) · [PyPI Package](https://pypi.org/project/civicmetric/)
+- **Nationwide Case Study:** [stim-blip/indonesia-apbd-audit](https://github.com/stim-blip/indonesia-apbd-audit) — reproducible audit of IDR 1,365.10T across all 38 Indonesian provincial budgets (2023–2024)
+- **Client-Side Calculator:** [stim-blip/civicmetric-web](https://github.com/stim-blip/civicmetric-web) · [Live App](https://xlixzolit.github.io/civicmetric-web/)
+
+---
+
+### 2. Persist — Habit, Time & Statistical Self-Analytics Suite
+*Kotlin · Jetpack Compose · Compose Multiplatform · SQLite · Supabase E2EE*
 
 <a href="https://github.com/stim-blip/persist-releases/releases/latest">
-  <img src="https://raw.githubusercontent.com/stim-blip/persist-releases/main/assets/persist-v1.4.1.2.png" alt="Persist v1.4.1.2 — To-Do, Track and Analisis screens" width="100%">
+  <img src="https://raw.githubusercontent.com/stim-blip/persist-releases/main/assets/persist-v1.4.1.2.png" alt="Persist — Habits, Time Tracking and Statistical Analytics" width="100%">
 </a>
 
-**A habit, time and goal system with a built-in analytics engine.** Native Android app (plus a Linux desktop app),
-synced through the cloud with client-side encryption.
+Offline-first habit, time-tracking, and goal system for Android and Linux Desktop featuring an **80+ card statistical analytics engine** (EWMA consistency curves with forecast, change-point detection, Markov failure risk, survival curves, partial correlations, and reliability badges) with client-side `AES-256-GCM` cloud sync and OTA updates.
 
-| Area | What it does |
-| :--- | :--- |
-| **Habits (To-Do)** | Atomic Habits built in: identity votes, two-minute minimal versions, habit stacking ("after … at …"), a *Reduce* mode for bad habits with clean-day streaks, and real reminders with Done / +1 actions. |
-| **Track** | Stopwatch, time ranges or plain durations on a 24-hour timeline that shows *target vs. reality*. Logged time automatically advances the linked habit. |
-| **Analytics** | 80+ analysis cards: consistency curve with forecast, change-point detection, Markov-chain failure risk, survival curves, partial correlations, sleep health & sleep debt, compound "1% a day" scores, weekly summaries and realistic target suggestions. Every card shows a data-reliability badge. |
-| **Daily check-in** | Mood, energy, sleep quality and reasons for missed habits, linked back to outcomes with COM-B / Four Laws suggestions. |
-| **Screen time** | Hourly phone usage, unlocks, top apps and user-editable app categories (productive / neutral / distraction) correlated with habits. |
-| **Goals** | Milestones, roadmap phases, then-vs-now reflections, burn-up projections and weekly reviews. |
-| **Privacy & sync** | Room/SQLite as source of truth, Supabase sync with strict row-level security, AES-256-GCM client-side encryption. |
-| **Self-updating** | In-app OTA updates from a version manifest and GitHub Releases. |
+- **Releases (`v1.4.1.3`):** [stim-blip/persist-releases](https://github.com/stim-blip/persist-releases) *(application source private)*
 
-**Stack:** `Kotlin` `Jetpack Compose` `Compose Multiplatform` `Room` `SQLite` `Coroutines & Flow` `Supabase` `OkHttp`
+---
 
-## ForestWealth
+### 3. Web Applications & Tools
 
-**A shared-wallet finance app for Android.** Record income and expenses together, see statistics, and get a
-notification for every change made by anyone in the wallet. Supabase Auth with row-level security and PIN lockout.
+| Project | Stack | Summary | Links |
+| :--- | :--- | :--- | :--- |
+| **Mulai Belajar** | TypeScript · Vite · CSS | Offline-first focus dial, 66-day non-reset habit tracker, and Wilson 95% CI / EWMA self-analytics app. | [Repo](https://github.com/stim-blip/mulai-belajar) · [Live](https://stim-blip.github.io/mulai-belajar/) |
+| **siapUTBK** | HTML · JS · Web Crypto | Client-side `AES-256-GCM` encrypted UTBK SNBT 2027 tryout and drill portal (1,877 active questions). | [Repo](https://github.com/stim-blip/siapUTBK) · [Live](https://stim-blip.github.io/siapUTBK/) |
+| **ForestWealth** | Kotlin · Compose · Supabase | Shared-wallet finance app for Android with row-level security, PIN lockout, and OTA updates. | [Releases](https://github.com/stim-blip/forestwealth-releases) *(source private)* |
 
-## Repositories
+---
 
-| Repository | Description |
-| :--- | :--- |
-| [**persist-releases**](https://github.com/stim-blip/persist-releases) | Persist release binaries (Android APK, Linux DEB) and the OTA update channel. |
-| [**forestwealth-releases**](https://github.com/stim-blip/forestwealth-releases) | ForestWealth release binaries (Android APK) and the OTA update channel. |
-| Persist · ForestWealth *(private)* | Application source code. |
+## Private Research & Systems
+
+- **Quantitative Finance & Macro Systems:** Tick-level backtesting engines (`C++17` and `Python` + `Numba`), Monte Carlo and walk-forward validation suites, and macroeconomic nowcasting pipelines (`BLS` / `FRED` / `yfinance`).
+- **Low-Overhead Native Tools:** Multi-threaded desktop applications in `Rust` (`eframe`/`egui`, `rayon`) and native Android system utilities designed for low-RAM Linux hardware.
+
+---
+
+## Public Repositories
+
+| Repository | Domain | Description |
+| :--- | :--- | :--- |
+| [**civicmetric**](https://github.com/stim-blip/civicmetric) | Python / Econometrics | Zero-dependency fiscal audit toolkit, CLI, and MCP server. |
+| [**civicmetric-web**](https://github.com/stim-blip/civicmetric-web) | JavaScript / Static Web | 100% client-side APBN/APBD/LPSE/LHKPN audit calculator. |
+| [**indonesia-apbd-audit**](https://github.com/stim-blip/indonesia-apbd-audit) | Python / Open Data | Reproducible 38-province Indonesian budget audit (IDR 1,365T). |
+| [**mulai-belajar**](https://github.com/stim-blip/mulai-belajar) | TypeScript / Vite | Offline-first focus dial and statistical habit analytics web app. |
+| [**siapUTBK**](https://github.com/stim-blip/siapUTBK) | Web Crypto / EdTech | Encrypted UTBK SNBT 2027 tryout and drill portal. |
+| [**persist-releases**](https://github.com/stim-blip/persist-releases) | Android / Linux | Persist binary releases (APK, DEB) and OTA channel. |
+| [**forestwealth-releases**](https://github.com/stim-blip/forestwealth-releases) | Android | ForestWealth binary releases (APK) and OTA channel. |
 
 ---
 
 <div align="center">
-<sub>Based in Indonesia.</sub>
+<sub>Based in Indonesia · Open to quantitative research, data engineering, and software engineering opportunities.</sub>
 </div>
