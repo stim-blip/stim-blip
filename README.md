@@ -29,7 +29,17 @@ I build reproducible econometric and data pipelines, low-overhead native apps (A
 
 ## Featured Work
 
-### 1. CivicMetric — Public Fiscal Audit & Econometrics Toolkit
+### 1. Hard to Fool in Gold: MHGS Empirical Research Monograph
+*Rust · Python · Numba · 309.4M Bid-Ask Ticks · 5-Gate Overfitting Seal*
+
+Independent empirical study auditing 52 pre-registered trading hypotheses in spot gold across 17 years of Point-in-Time daily cross-asset data (2010–2026) and 309.4 million real bid-ask ticks (2020–2026). Documents why 5/5 intraday breakouts failed under tick-level friction, why regularized ML meta-labeling lost to a single dimensionless liquidity filter over 20 purged OOS quarters, and how a 5-Gate Overfitting Seal (DSR, CSCV PBO, Hansen SPA, MinTRL, Regime Stability) separates a historically certified 17Y low-frequency core from a provisional 7Y hybrid.
+
+- **Public Research Dossier & Exhibits:** [stim-blip/mhgs-research](https://github.com/stim-blip/mhgs-research) · [Free 2-Page Sample (PDF)](https://github.com/stim-blip/mhgs-research/blob/main/MHGS_Free_Sample_2Pages.pdf)
+- **Full 15-Page Monograph + `five_gate_audit.py` Toolkit:** [Gumroad](https://pribonezz.gumroad.com/l/hard-to-fool-gold) *(proprietary trading parameters withheld)*
+
+---
+
+### 2. CivicMetric — Public Fiscal Audit & Econometrics Toolkit
 *Python · Zero-Dependency · PyPI `v0.4.0` · MCP Server*
 
 Open-source Python library, CLI, and `stdio` JSON-RPC 2.0 MCP server for public budget auditing (APBN/APBD), procurement econometrics (Benford's Law, HHI, bid-rotation detection), causal policy evaluation (Panel DiD with parallel-trends checks), and conflict-of-interest graph screening.
@@ -40,7 +50,7 @@ Open-source Python library, CLI, and `stdio` JSON-RPC 2.0 MCP server for public 
 
 ---
 
-### 2. Persist — Habit, Time & Statistical Self-Analytics Suite
+### 3. Persist — Habit, Time & Statistical Self-Analytics Suite
 *Kotlin · Jetpack Compose · Compose Multiplatform · SQLite · Supabase E2EE*
 
 <a href="https://github.com/stim-blip/persist-releases/releases/latest">
@@ -53,7 +63,7 @@ Offline-first habit, time-tracking, and goal system for Android and Linux Deskto
 
 ---
 
-### 3. Web Applications & Tools
+### 4. Web Applications & Tools
 
 | Project | Stack | Summary | Links |
 | :--- | :--- | :--- | :--- |
@@ -74,6 +84,7 @@ Offline-first habit, time-tracking, and goal system for Android and Linux Deskto
 
 | Repository | Domain | Description |
 | :--- | :--- | :--- |
+| [**mhgs-research**](https://github.com/stim-blip/mhgs-research) | Quant Research / Rust + Python | Empirical audit of 52 gold hypotheses across 17 years & 309M+ ticks (dossier, exhibits, 2-page sample). |
 | [**civicmetric**](https://github.com/stim-blip/civicmetric) | Python / Econometrics | Zero-dependency fiscal audit toolkit, CLI, and MCP server. |
 | [**civicmetric-web**](https://github.com/stim-blip/civicmetric-web) | JavaScript / Static Web | 100% client-side APBN/APBD/LPSE/LHKPN audit calculator. |
 | [**indonesia-apbd-audit**](https://github.com/stim-blip/indonesia-apbd-audit) | Python / Open Data | Reproducible 38-province Indonesian budget audit (IDR 1,365T). |
