@@ -1,103 +1,58 @@
-<div align="center">
-
 # Muhammad Nizar
 
-**Systems, Quantitative Research & Software Engineering** · Indonesia
+Quantitative researcher and systems engineer in Depok, Indonesia.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-stim--blip.github.io-111110?style=flat-square)](https://stim-blip.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-nizar-dev/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/flico.za/)
+[Portfolio](https://stim-blip.github.io/) · [LinkedIn](https://www.linkedin.com/in/muhammad-nizar-dev/) · [Gumroad](https://pribonezz.gumroad.com) · [PyPI](https://pypi.org/project/civicmetric/) · [Email](mailto:pribonezzprisai@gmail.com)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-</div>
+I test systematic trading ideas on raw bid-ask tick data, maintain public fiscal audit software in Python, and write low-overhead apps in Rust, Kotlin, and C++ for a Linux laptop with 5.6 GB RAM.
 
 ---
 
-## About
+## Quantitative Research (166 Hypotheses · 1.38B Real Ticks)
 
-I build reproducible econometric and data pipelines, low-overhead native apps (Android and Linux desktop), and offline-first web tools. My work sits at the intersection of **quantitative finance / systematic macro**, **statistical data engineering**, and **privacy-first software**.
+All studies use pre-registered hypothesis ledgers, Point-in-Time macro data, custom Rust/Numba tick simulation, and five-gate overfitting checks (DSR, CSCV PBO across 924 splits, Hansen SPA, MinTRL, and Regime Stability). Failed ideas and negative results stay in the public record.
 
-- **Data & Econometrics:** Zero-dependency Python tooling, time-series and walk-forward validation, macroeconomic nowcasting, and public-sector fiscal auditing.
-- **Systems & Native Apps:** Offline-first Android (Kotlin / Jetpack Compose) and Linux desktop utilities (Rust `egui`, Compose Multiplatform) built for constrained hardware.
-- **Engineering Discipline:** Reproducible pipelines, client-side encryption (`AES-256-GCM`), and out-of-sample testing.
-
----
-
-## Featured Work
-
-### 1. The *Hard to Fool* Quantitative Research Trilogy (Gold · Crypto · Multi-Asset)
-*Rust · Python · Numba · 1.095B Real Bid-Ask Ticks · 112 Pre-Registered Trials · 5-Gate Overfitting Seal*
-
-Three-part independent empirical monograph series auditing **112 pre-registered systematic hypotheses** across **1.095 billion real bid-ask ticks** (2020–2026) and 17 years of Point-in-Time macro data (2010–2026), built on a causal five-module engine (`20/20` bit-for-bit causality tests) and audited via DSR, CSCV PBO (924 splits), Hansen SPA, MinTRL, and 15,000+ path Monte Carlo suites:
-
-- **No. 1 — Gold (`MHGS v1.1`, 52 trials, 394.4M ticks):** [stim-blip/mhgs-research](https://github.com/stim-blip/mhgs-research) · [Free Sample](https://github.com/stim-blip/mhgs-research/blob/main/MHGS_Free_Sample_2Pages.pdf) · [Monograph + Code](https://pribonezz.gumroad.com/l/hard-to-fool-gold) *(17Y core SR +0.97, PBO 16.1% PASS; 11Y hybrid SR +1.24, MaxDD 4.8%, PBO 17.5% PASS)*
-- **No. 2 — Crypto (`MPCS`, 51 trials, 785.6M ticks):** [stim-blip/mpcs-research](https://github.com/stim-blip/mpcs-research) · [Free Sample](https://github.com/stim-blip/mpcs-research/blob/main/MPCS_Free_Sample_2Pages.pdf) · [Monograph + Code](https://pribonezz.gumroad.com/l/hard-to-fool-crypto) *(7Y real-tick SR +1.45, MaxDD −15.1% vs. −76.3% B&H, unedited −53% BTC holdout)*
-- **No. 3 — Multi-Asset + Dynamic MM (`MABC`, 9 overlays, 1.095B ticks):** [stim-blip/mabc-research](https://github.com/stim-blip/mabc-research) · [Free Sample](https://github.com/stim-blip/mabc-research/blob/main/MABC_Free_Sample_2Pages.pdf) · [Monograph + Code](https://pribonezz.gumroad.com/l/hard-to-fool-multi-asset) *(Gold-Crypto daily corr +0.085, Conviction Sizing MM3 SR +1.72, MaxDD −7.2%, Calmar 1.89)*
+| Study | Scope | Key Result | Links |
+| :--- | :--- | :--- | :--- |
+| **Multi-Asset (MABC)** | 1.095B ticks (2020–2026), 9 MM overlays | Gold-Crypto daily corr `+0.085`; Conviction Sizing MM3 `+1.72` Sharpe (`+1.62` at 2x cost), `-7.2%` MaxDD, `$25k+` real-lot threshold | [Dossier](https://github.com/stim-blip/mabc-research) · [Sample PDF](https://github.com/stim-blip/mabc-research/blob/main/MABC_Free_Sample_2Pages.pdf) · [Monograph](https://pribonezz.gumroad.com/l/hard-to-fool-multi-asset) |
+| **Gold (MHGS v1.1)** | 17Y PIT daily + 394.4M ticks (11Y), 52 trials | 17Y LFT `+0.97` Sharpe (`16.1%` PBO PASS); 11Y Hybrid `+1.24` Sharpe (`4.8%` MaxDD, `17.5%` PBO PASS); frozen filter blocked `605/605` losing 2016–2019 fills | [Dossier](https://github.com/stim-blip/mhgs-research) · [Sample PDF](https://github.com/stim-blip/mhgs-research/blob/main/MHGS_Free_Sample_2Pages.pdf) · [Monograph](https://pribonezz.gumroad.com/l/hard-to-fool-gold) |
+| **Crypto (MPCS)** | 785.6M ticks (2020–2026), 51 trials, `-53%` holdout | `+1.45` Sharpe (`+1.38` at 2x spread), `-15.1%` MaxDD vs `-76.3%` B&H, `31.3%` PBO PASS (4/5 gates, honest Gate 5 warning) | [Dossier](https://github.com/stim-blip/mpcs-research) · [Sample PDF](https://github.com/stim-blip/mpcs-research/blob/main/MPCS_Free_Sample_2Pages.pdf) · [Monograph](https://pribonezz.gumroad.com/l/hard-to-fool-crypto) |
+| **G10 FX Audit** | 6 central banks + OECD/CFTC + 207.4M ticks, 54 trials | Rejected for live deployment (`0/54` survivors); isolated Yahoo `00:00 UTC` close-time leak (`+2.01 -> -0.56`) and retail swap drag | [Portfolio summary](https://stim-blip.github.io/#research) |
 
 ---
 
-### 2. CivicMetric — Public Fiscal Audit & Econometrics Toolkit
-*Python · Zero-Dependency · PyPI `v0.4.0` · MCP Server*
+## Open Source & Systems
 
-Open-source Python library, CLI, and `stdio` JSON-RPC 2.0 MCP server for public budget auditing (APBN/APBD), procurement econometrics (Benford's Law, HHI, bid-rotation detection), causal policy evaluation (Panel DiD with parallel-trends checks), and conflict-of-interest graph screening.
+### CivicMetric (`v0.4.0`)
+Zero-dependency Python library, CLI, and `stdio` JSON-RPC 2.0 MCP server (`48/48` tests passing) for public budget auditing (APBN/APBD), procurement econometrics (Benford's Law, HHI, bid-rotation checks), Panel DiD, and conflict-of-interest graph screening.
 
-- **Core Toolkit:** [stim-blip/civicmetric](https://github.com/stim-blip/civicmetric) · [PyPI Package](https://pypi.org/project/civicmetric/)
-- **Nationwide Case Study:** [stim-blip/indonesia-apbd-audit](https://github.com/stim-blip/indonesia-apbd-audit) — reproducible audit of IDR 1,365.10T across all 38 Indonesian provincial budgets (2023–2024)
-- **Client-Side Calculator:** [stim-blip/civicmetric-web](https://github.com/stim-blip/civicmetric-web) · [Live App](https://xlixzolit.github.io/civicmetric-web/)
+- [stim-blip/civicmetric](https://github.com/stim-blip/civicmetric) · [PyPI](https://pypi.org/project/civicmetric/)
+- [stim-blip/indonesia-apbd-audit](https://github.com/stim-blip/indonesia-apbd-audit): reproducible audit of IDR 1,365.10T across 76 official DJPK Kemenkeu files covering all 38 Indonesian provinces (2023–2024)
+- [stim-blip/civicmetric-web](https://github.com/stim-blip/civicmetric-web) · [Live Calculator](https://xlixzolit.github.io/civicmetric-web/)
 
----
-
-### 3. Persist — Habit, Time & Statistical Self-Analytics Suite
-*Kotlin · Jetpack Compose · Compose Multiplatform · SQLite · Supabase E2EE*
+### Persist
+Offline-first habit, time-tracking, and statistical self-analytics app for Android and Linux Desktop (`Kotlin`, `Jetpack Compose`, `SQLite`, client-side `AES-256-GCM` sync) with 80+ statistical cards (EWMA forecasts, change-point detection, Markov failure risk, and survival curves).
 
 <a href="https://github.com/stim-blip/persist-releases/releases/latest">
-  <img src="https://raw.githubusercontent.com/stim-blip/persist-releases/main/assets/persist-v1.4.1.2.png" alt="Persist — Habits, Time Tracking and Statistical Analytics" width="100%">
+  <img src="https://raw.githubusercontent.com/stim-blip/persist-releases/main/assets/persist-v1.4.1.2.png" alt="Persist statistical habit analytics interface" width="100%">
 </a>
 
-Offline-first habit, time-tracking, and goal system for Android and Linux Desktop featuring an **80+ card statistical analytics engine** (EWMA consistency curves with forecast, change-point detection, Markov failure risk, survival curves, partial correlations, and reliability badges) with client-side `AES-256-GCM` cloud sync and OTA updates.
+- Releases (`v1.4.1.3`): [stim-blip/persist-releases](https://github.com/stim-blip/persist-releases) *(source private)*
 
-- **Releases (`v1.4.1.3`):** [stim-blip/persist-releases](https://github.com/stim-blip/persist-releases) *(application source private)*
+### Other Public Builds
 
----
-
-### 4. Web Applications & Tools
-
-| Project | Stack | Summary | Links |
+| Repository | Stack | Notes | Links |
 | :--- | :--- | :--- | :--- |
-| **Mulai Belajar** | TypeScript · Vite · CSS | Offline-first focus dial, 66-day non-reset habit tracker, and Wilson 95% CI / EWMA self-analytics app. | [Repo](https://github.com/stim-blip/mulai-belajar) · [Live](https://stim-blip.github.io/mulai-belajar/) |
-| **siapUTBK** | HTML · JS · Web Crypto | Client-side `AES-256-GCM` encrypted UTBK SNBT 2027 tryout and drill portal (1,877 active questions). | [Repo](https://github.com/stim-blip/siapUTBK) · [Live](https://stim-blip.github.io/siapUTBK/) |
-| **ForestWealth** | Kotlin · Compose · Supabase | Shared-wallet finance app for Android with row-level security, PIN lockout, and OTA updates. | [Releases](https://github.com/stim-blip/forestwealth-releases) *(source private)* |
+| **Mulai Belajar** | TypeScript, Vite | Offline-first focus dial, 66-day habit tracker, and Wilson 95% CI / EWMA self-analytics. | [Repo](https://github.com/stim-blip/mulai-belajar) · [Live](https://stim-blip.github.io/mulai-belajar/) |
+| **siapUTBK** | HTML, JS, Web Crypto | Client-side `AES-256-GCM` encrypted UTBK SNBT 2027 drill portal (`1,877` active questions). | [Repo](https://github.com/stim-blip/siapUTBK) · [Live](https://stim-blip.github.io/siapUTBK/) |
+| **ForestWealth** | Kotlin, Compose, Supabase | Shared-wallet Android finance app with RLS, PIN lockout, and OTA updates. | [Releases](https://github.com/stim-blip/forestwealth-releases) *(source private)* |
+
+Private local builds include BLS/FRED PPI macro nowcasting (OOS Headline R² `0.617`, `81.6%` directional accuracy), native Rust desktop apps (`eframe/egui`, `rayon`), offline Whisper/MediaPipe utilities for low-RAM Linux, and a `1.7 MB` zero-dependency `C++20/AAudio` groovebox synthesizer APK (`TODEP`).
 
 ---
 
-## Private Research & Systems
+## Stack
 
-- **Quantitative Finance & Macro Systems:** Tick-level backtesting engines (`C++17` and `Python` + `Numba`), Monte Carlo and walk-forward validation suites, and macroeconomic nowcasting pipelines (`BLS` / `FRED` / `yfinance`).
-- **Low-Overhead Native Tools:** Multi-threaded desktop applications in `Rust` (`eframe`/`egui`, `rayon`) and native Android system utilities designed for low-RAM Linux hardware.
-
----
-
-## Public Repositories
-
-| Repository | Domain | Description |
-| :--- | :--- | :--- |
-| [**mhgs-research**](https://github.com/stim-blip/mhgs-research) | Quant Research / Rust + Python | Trilogy No. 1 (Gold v1.1): 52 hypotheses across 17 years & 394.4M ticks (11Y Hybrid PBO 17.5% PASS). |
-| [**mpcs-research**](https://github.com/stim-blip/mpcs-research) | Quant Research / Python + Numba | Trilogy No. 2 (Crypto): 51 hypotheses across 785.6M ticks & -53% one-shot holdout (dossier, exhibits, 2-page sample). |
-| [**mabc-research**](https://github.com/stim-blip/mabc-research) | Quant Research / Multi-Asset | Trilogy No. 3 (Multi-Asset + MM): Gold+Crypto orthogonality & 9 dynamic overlays across 1.095B ticks. |
-| [**civicmetric**](https://github.com/stim-blip/civicmetric) | Python / Econometrics | Zero-dependency fiscal audit toolkit, CLI, and MCP server. |
-| [**civicmetric-web**](https://github.com/stim-blip/civicmetric-web) | JavaScript / Static Web | 100% client-side APBN/APBD/LPSE/LHKPN audit calculator. |
-| [**indonesia-apbd-audit**](https://github.com/stim-blip/indonesia-apbd-audit) | Python / Open Data | Reproducible 38-province Indonesian budget audit (IDR 1,365T). |
-| [**mulai-belajar**](https://github.com/stim-blip/mulai-belajar) | TypeScript / Vite | Offline-first focus dial and statistical habit analytics web app. |
-| [**siapUTBK**](https://github.com/stim-blip/siapUTBK) | Web Crypto / EdTech | Encrypted UTBK SNBT 2027 tryout and drill portal. |
-| [**persist-releases**](https://github.com/stim-blip/persist-releases) | Android / Linux | Persist binary releases (APK, DEB) and OTA channel. |
-| [**forestwealth-releases**](https://github.com/stim-blip/forestwealth-releases) | Android | ForestWealth binary releases (APK) and OTA channel. |
-
----
-
-<div align="center">
-<sub>Based in Indonesia · Open to quantitative research, data engineering, and software engineering opportunities.</sub>
-</div>
+- **Languages:** Python, Rust, C++, TypeScript, JavaScript, Kotlin, Go, SQL, GDScript
+- **Quantitative:** NumPy, Pandas, Numba, SciPy, Time-Series Validation, DSR / CSCV PBO / Hansen SPA, Monte Carlo
+- **Systems & Web:** Linux, eframe/egui, Jetpack Compose, Vite, Express, MariaDB, SQLite, Supabase, MCP Servers
