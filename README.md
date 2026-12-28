@@ -34,7 +34,7 @@ I build reproducible econometric and data pipelines, low-overhead native apps (A
 
 Three-part independent empirical monograph series auditing **112 pre-registered systematic hypotheses** across **1.095 billion real bid-ask ticks** (2020–2026) and 17 years of Point-in-Time macro data (2010–2026), built on a causal five-module engine (`20/20` bit-for-bit causality tests) and audited via DSR, CSCV PBO (924 splits), Hansen SPA, MinTRL, and 15,000+ path Monte Carlo suites:
 
-- **No. 1 — Gold (`MHGS`, 52 trials, 309.4M ticks):** [stim-blip/mhgs-research](https://github.com/stim-blip/mhgs-research) · [Free Sample](https://github.com/stim-blip/mhgs-research/blob/main/MHGS_Free_Sample_2Pages.pdf) · [Monograph + Code](https://pribonezz.gumroad.com/l/hard-to-fool-gold) *(17Y core SR +0.97, PBO 16.1% PASS vs. 7Y hybrid PBO 52.6%)*
+- **No. 1 — Gold (`MHGS v1.1`, 52 trials, 394.4M ticks):** [stim-blip/mhgs-research](https://github.com/stim-blip/mhgs-research) · [Free Sample](https://github.com/stim-blip/mhgs-research/blob/main/MHGS_Free_Sample_2Pages.pdf) · [Monograph + Code](https://pribonezz.gumroad.com/l/hard-to-fool-gold) *(17Y core SR +0.97, PBO 16.1% PASS; 11Y hybrid SR +1.24, MaxDD 4.8%, PBO 17.5% PASS)*
 - **No. 2 — Crypto (`MPCS`, 51 trials, 785.6M ticks):** [stim-blip/mpcs-research](https://github.com/stim-blip/mpcs-research) · [Free Sample](https://github.com/stim-blip/mpcs-research/blob/main/MPCS_Free_Sample_2Pages.pdf) · [Monograph + Code](https://pribonezz.gumroad.com/l/hard-to-fool-crypto) *(7Y real-tick SR +1.45, MaxDD −15.1% vs. −76.3% B&H, unedited −53% BTC holdout)*
 - **No. 3 — Multi-Asset + Dynamic MM (`MABC`, 9 overlays, 1.095B ticks):** [stim-blip/mabc-research](https://github.com/stim-blip/mabc-research) · [Free Sample](https://github.com/stim-blip/mabc-research/blob/main/MABC_Free_Sample_2Pages.pdf) · [Monograph + Code](https://pribonezz.gumroad.com/l/hard-to-fool-multi-asset) *(Gold-Crypto daily corr +0.085, Conviction Sizing MM3 SR +1.72, MaxDD −7.2%, Calmar 1.89)*
 
@@ -85,7 +85,7 @@ Offline-first habit, time-tracking, and goal system for Android and Linux Deskto
 
 | Repository | Domain | Description |
 | :--- | :--- | :--- |
-| [**mhgs-research**](https://github.com/stim-blip/mhgs-research) | Quant Research / Rust + Python | Trilogy No. 1 (Gold): 52 hypotheses across 17 years & 309.4M ticks (dossier, exhibits, 2-page sample). |
+| [**mhgs-research**](https://github.com/stim-blip/mhgs-research) | Quant Research / Rust + Python | Trilogy No. 1 (Gold v1.1): 52 hypotheses across 17 years & 394.4M ticks (11Y Hybrid PBO 17.5% PASS). |
 | [**mpcs-research**](https://github.com/stim-blip/mpcs-research) | Quant Research / Python + Numba | Trilogy No. 2 (Crypto): 51 hypotheses across 785.6M ticks & -53% one-shot holdout (dossier, exhibits, 2-page sample). |
 | [**mabc-research**](https://github.com/stim-blip/mabc-research) | Quant Research / Multi-Asset | Trilogy No. 3 (Multi-Asset + MM): Gold+Crypto orthogonality & 9 dynamic overlays across 1.095B ticks. |
 | [**civicmetric**](https://github.com/stim-blip/civicmetric) | Python / Econometrics | Zero-dependency fiscal audit toolkit, CLI, and MCP server. |
